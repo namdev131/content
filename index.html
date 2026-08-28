@@ -1,69 +1,3 @@
-đưa phần up ảnh banner , chuyên mục , thẻ lên, nav ngang  
-
-Ảnh đã tạo: Bảng điều khiển CMS RVSTIN hiện đại
-
-Ảnh đã tạo: Bảng điều khiển biên tập viên Việt Nga
-
-Ảnh đã tạo: Bảng điều khiển CMS Việt Nam – Nga
-
-Thêm các chức năng dựa trên tin nhắn này
-
-bỏ 3 phần này đi, thêm ngôn ngữ thay đổi ngôn ngữ của trang Nga và Việt chứ không phải ngôn ngữ trong phần chỉnh sửa bài viết
-
-bỏ phần này đi
-
-Xong sếp. Em đã bỏ hoàn toàn phần:
-
-    Cơ quan / đơn vị công bố
-
-    Ngày công bố
-
-    Tệp / liên kết văn bản đính kèm
-
-Giờ chọn Công bố sẽ không hiện thêm form phụ nào nữa.
-
-
-Thêm chức năng chọn bài viết đang sửa ví dụ đang sửa người dùng chọn lại vào mục Viết bài mới, thì hiển thị thông báo là Bài viết chưa được lưu bạn có muốn lưu không, đauw ra các lựa chọn huỷ, không lưu và lưu, nếu lưu thì lưu bản nháp rồi mở trang tạo bài viết mới, nếu huỷ thì không lưu chuyển sang trang trắng tạo bài viết mới, huỷ thì vẫn nằm yên ở bài đang chỉnh sửa
-
-Xong sếp. Em đã thêm cơ chế cảnh báo khi đang sửa bài mà bấm lại Viết bài mới:
-
-    Hủy → đóng thông báo, giữ nguyên bài đang chỉnh sửa.
-
-    Không lưu → bỏ toàn bộ thay đổi chưa lưu, mở form bài viết mới trắng.
-
-    Lưu → lưu bài hiện tại thành bản nháp, sau đó mở form bài viết mới trắng.
-
-    Chỉ hiện cảnh báo khi có thay đổi thực sự chưa lưu.
-
-    Khi đóng tab/trình duyệt mà còn thay đổi chưa lưu, trình duyệt cũng sẽ cảnh báo.
-
-    Luồng này cũng áp dụng khi tạo nhanh Công bố / Sự kiện / Dự án từ các mục tương ứng.
-
-
-Tạo kiểu thông báo dynamic island dạng glass
-
-Xong sếp. Em đã đổi cảnh báo chưa lưu sang Dynamic Island dạng glass:
-
-    Nằm giữa phía trên màn hình.
-
-    Nền kính trong suốt, blur mạnh, có saturation.
-
-    Bo pill kiểu Dynamic Island.
-
-    Animation xuất hiện/mở rộng mượt.
-
-    Có icon cảnh báo.
-
-    3 nút ngay trong island: Hủy / Không lưu / Lưu.
-
-    Có backdrop mờ nhẹ phía sau.
-
-    Nhấn Esc, nút ×, hoặc nền ngoài sẽ tương đương Hủy.
-
-    Responsive tốt trên mobile.
-
-    Cảnh báo khi tạo nhanh Sự kiện/Dự án/Công bố cũng dùng cùng Dynamic Island.
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -1722,5 +1656,3 @@ setTimeout(applyLanguage,0);
 </script>
 </body>
 </html>
-
-
